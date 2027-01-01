@@ -1,7 +1,7 @@
 # renovate: datasource=npm depName=jscpd
 JSCPD_VERSION := 5.4.4
 # renovate: datasource=npm depName=markdownlint-cli2
-MARKDOWNLINT_VERSION := 0.24.2
+MARKDOWNLINT_VERSION := 0.25.0
 # renovate: datasource=pypi depName=schemathesis
 SCHEMATHESIS_VERSION := 4.36.3
 # renovate: datasource=npm depName=@hey-api/openapi-ts
