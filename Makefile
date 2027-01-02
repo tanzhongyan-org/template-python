@@ -3,7 +3,7 @@ JSCPD_VERSION := 5.4.4
 # renovate: datasource=npm depName=markdownlint-cli2
 MARKDOWNLINT_VERSION := 0.25.0
 # renovate: datasource=pypi depName=schemathesis
-SCHEMATHESIS_VERSION := 4.36.3
+SCHEMATHESIS_VERSION := 4.36.4
 # renovate: datasource=npm depName=@hey-api/openapi-ts
 OPENAPI_TS_VERSION := 0.99.0
 # TypeScript stays below 7: hey-api 0.99 imports the TypeScript 5 default
